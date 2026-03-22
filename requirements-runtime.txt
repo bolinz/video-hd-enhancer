@@ -1,0 +1,5 @@
+coremltools==9.0
+pillow==11.3.0
+opencv-contrib-python-headless==4.10.0.84
+huggingface_hub==0.36.2
+mflux==0.2.1
